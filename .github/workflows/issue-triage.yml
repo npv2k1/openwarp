@@ -118,7 +118,7 @@ jobs:
 
       - name: Run Claude triage
         if: steps.check.outputs.already_triaged == 'false'
-        uses: anthropics/claude-code-action@v1
+        uses: anthropics/claude-code-action@v1.0.120
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           # 工具白名单：只允许只读探索 + 受控的 gh issue 子命令。
